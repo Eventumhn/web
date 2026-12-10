@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eventum · Ceremonia de Entrega de Becas UNITEC 2027</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0720;--card:#1e1238;--line:rgba(185,166,255,.14);--orange:#ee4b22;--orange2:#ff6a3d;--gold:#f2b84b;--lav:#b9a6ff;--text:#f6f2ff;--muted:#a99dc4;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(1100px 620px at 80% -10%,rgba(238,75,34,.22),transparent 60%),radial-gradient(900px 600px at 0% 10%,rgba(124,92,214,.25),transparent 60%),var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;width:100%;margin:0 auto;padding:0 26px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Sora;font-weight:800;font-size:1.25rem;letter-spacing:.08em}
+.brand img{width:38px;height:38px;object-fit:contain}
+.wa{font-size:.88rem;padding:10px 20px;border-radius:999px;border:1.5px solid rgba(255,255,255,.25);transition:.3s var(--ease)}
+.wa:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+main{flex:1;padding:60px 0 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:var(--gold)}
+h1{font-family:Sora;font-size:clamp(2.4rem,6vw,4.6rem);font-weight:800;line-height:1;letter-spacing:-.03em;margin-bottom:56px;max-width:900px}
+.grad{background:linear-gradient(90deg,var(--orange) 0%,var(--gold) 60%,#ffe2a6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.thin{font-weight:300;color:var(--lav)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{position:relative;display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px;overflow:hidden;transition:.35s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 220px at 100% 0%,rgba(238,75,34,.18),transparent 60%);opacity:0;transition:opacity .35s}
+.card:hover{transform:translateY(-4px);border-color:rgba(238,75,34,.55)}
+.card:hover::before{opacity:1}
+.n{font-family:Sora;font-size:.8rem;font-weight:600;color:var(--orange);letter-spacing:.14em;text-transform:uppercase;position:relative}
+.card h2{font-family:Sora;font-size:1.6rem;font-weight:700;letter-spacing:-.02em;position:relative}
+.card p{color:var(--muted);font-size:.98rem;line-height:1.55;position:relative}
+.btn{position:relative;margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;background:var(--orange);color:#fff;font-weight:600;font-size:.95rem;box-shadow:0 14px 40px -12px rgba(238,75,34,.8);transition:.3s var(--ease)}
+.card:hover .btn{background:var(--orange2)}
+.arrow{transition:transform .3s var(--ease)}.card:hover .arrow{transform:translateX(4px)}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.86rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="https://eventumhn.com/"><img src="logo.png" alt="">EVENTUM</a>
+  <a class="wa" href="https://wa.me/50433618584" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+<main><div class="wrap">
+  <span class="eyebrow">Propuesta 2027</span>
+  <h1>Ceremonia de Entrega de Becas <span class="grad">UNITEC</span></h1>
+  <div class="grid">
+    <a class="card" href="auditorio-unitec/">
+      <span class="n">Propuesta 1</span>
+      <h2>Auditorio UNITEC</h2>
+      <p>Pantalla LED curva central con pantallas laterales circulares, iluminación robótica sincronizada, escenario encortinado en negro y transmisión en vivo.</p>
+      <span class="btn">Ver render 3D <span class="arrow">→</span></span>
+    </a>
+    <a class="card" href="auditorio-leticia-ma-tay/">
+      <span class="n">Propuesta 2</span>
+      <h2>Auditorio Leticia Ma Tay <span class="thin">(CRAI)</span></h2>
+      <p>Pantalla existente al centro, dos pantallas laterales circulares en coroplast con robóticas e iluminación en azul UNITEC.</p>
+      <span class="btn">Ver render 3D <span class="arrow">→</span></span>
+    </a>
+  </div>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Eventum · San Pedro Sula, Honduras</span><span>info@eventum.hn · +504 3361-8584</span></div></footer>
+</body>
+</html>
